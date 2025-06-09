@@ -54,6 +54,7 @@ import Skeleton from '../components/Skeleton.tsx';
 import { twMerge } from 'tailwind-merge';
 import ButtonStar from '../components/ButtonStar.tsx';
 import MenuBot from '../components/MenuBot.tsx';
+import PharmaAILogo from '../components/PharmaAILogo.tsx';
 
 // Default model activation settings when no bot is selected
 const defaultActiveModels: ActiveModels = (() => {
@@ -562,7 +563,7 @@ const ChatPage: React.FC = () => {
               role="presentation"
               className="flex h-full flex-col overflow-auto pb-16">
               {messages?.length === 0 ? (
-                <div className="relative mb-[45vh]  flex w-full flex-col items-center justify-center">
+                <div className="relative mb-[45vh] flex w-full flex-col items-center justify-center">
                   {!loadingConversation && (
                     <SwitchBedrockModel
                       className="mb-6 mt-3 w-min"
@@ -570,6 +571,8 @@ const ChatPage: React.FC = () => {
                       botId={botId}
                     />
                   )}
+                  <PharmaAILogo className="mb-10 w-[15rem]"></PharmaAILogo>
+                  <div className="text-4xl font-bold text-gray">Clarion PharmaAI Playground</div>
                   <div className="px-20">
                     <div className="px-10 text-lg font-bold">
                       {isLoadingBot && botId && (
