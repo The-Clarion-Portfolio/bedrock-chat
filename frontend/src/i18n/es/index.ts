@@ -8,6 +8,7 @@ const translation = {
     app: {
       name: 'Chat Bedrock',
       inputMessage: 'Enviar un mensaje',
+      pinnedBots: 'Bots Fijados',
       starredBots: 'Bots Favoritos',
       recentlyUsedBots: 'Bots Usados Recientemente',
       conversationHistory: 'Historial',
@@ -40,6 +41,11 @@ const translation = {
         description:
           'La versión más reciente del modelo Claude más potente con capacidades de razonamiento mejoradas.',
       },
+      'claude-v4.5-opus': {
+        label: 'Claude 4.5 (Opus)',
+        description:
+          'Nuestro modelo más inteligente que combina capacidad máxima con rendimiento práctico.',
+      },
       'claude-v3-opus': {
         label: 'Claude 3 (Opus)',
         description: 'Modelo potente para tareas altamente complejas.',
@@ -52,6 +58,16 @@ const translation = {
       },
       'mistral-large': {
         label: 'Mistral Grande',
+      },
+      'gpt-oss-20b': {
+        label: 'GPT-OSS 20B',
+        description:
+          'Modelo de peso abierto de 20B parámetros con ventana de contexto de 128K y capacidades de razonamiento.',
+      },
+      'gpt-oss-120b': {
+        label: 'GPT-OSS 120B',
+        description:
+          'Modelo de peso abierto de 120B parámetros con ventana de contexto de 128K y capacidades avanzadas de razonamiento.',
       },
     },
     agent: {
@@ -321,6 +337,7 @@ Las categorías de clasificación son:
         newBot: 'Crear Nuevo Bot',
         create: 'Crear',
         edit: 'Editar',
+        save: 'Guardar',
         delete: 'Eliminar',
         share: 'Compartir',
         apiSettings: 'Configuración de Publicación de API',
