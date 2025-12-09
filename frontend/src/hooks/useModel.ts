@@ -93,9 +93,30 @@ const useModel = (botId?: string | null, activeModels?: ActiveModels) => {
         supportReasoning: true,
       },
       {
+        modelId: 'claude-v4.5-opus',
+        label: t('model.claude-v4.5-opus.label'),
+        description: t('model.claude-v4.5-opus.description'),
+        supportMediaType: CLAUDE_SUPPORTED_MEDIA_TYPES,
+        supportReasoning: true,
+      },
+      {
         modelId: 'claude-v4-sonnet',
         label: t('model.claude-v4-sonnet.label'),
         description: t('model.claude-v4-sonnet.description'),
+        supportMediaType: CLAUDE_SUPPORTED_MEDIA_TYPES,
+        supportReasoning: true,
+      },
+      {
+        modelId: 'claude-v4.5-sonnet',
+        label: t('model.claude-v4.5-sonnet.label'),
+        description: t('model.claude-v4.5-sonnet.description'),
+        supportMediaType: CLAUDE_SUPPORTED_MEDIA_TYPES,
+        supportReasoning: true,
+      },
+      {
+        modelId: 'claude-v4.5-haiku',
+        label: t('model.claude-v4.5-haiku.label'),
+        description: t('model.claude-v4.5-haiku.description'),
         supportMediaType: CLAUDE_SUPPORTED_MEDIA_TYPES,
         supportReasoning: true,
       },
@@ -207,6 +228,23 @@ const useModel = (botId?: string | null, activeModels?: ActiveModels) => {
         description: t('model.llama3-2-90b-instruct.description'),
         supportMediaType: LLAMA_SUPPORTED_MEDIA_TYPES,
         supportReasoning: false,
+      },
+      // OpenAI GPT-OSS models
+      {
+        modelId: 'gpt-oss-20b',
+        label: t('model.gpt-oss-20b.label'),
+        description: t('model.gpt-oss-20b.description'),
+        supportMediaType: [],
+        supportReasoning: true,
+        forceReasoningEnabled: true, // GPT-OSS always return reasoning contents.
+      },
+      {
+        modelId: 'gpt-oss-120b',
+        label: t('model.gpt-oss-120b.label'),
+        description: t('model.gpt-oss-120b.description'),
+        supportMediaType: [],
+        supportReasoning: true,
+        forceReasoningEnabled: true, // GPT-OSS always return reasoning contents.
       },
       // Mistral
       {
